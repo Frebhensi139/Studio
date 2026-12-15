@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karsa Visual Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#hero" class="brand" id="nav-nama-studio">Karsa Visual Studio</a>
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#jasa">Jasa</a>
+        <a href="#galeri">Karya</a>
+        <a href="#kontak" class="nav-link-kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <div id="status-error" class="status-error" role="alert" hidden>
+    Data website belum dapat dimuat. Pastikan alamat <code>API_URL</code> di <code>config.js</code> sudah mengarah ke server admin Anda.
+  </div>
+
+  <main>
+    <section id="hero" class="hero reveal">
+      <div class="container">
+        <div class="hero-inner">
+          <p class="kicker" id="hero-badge">Studio UI Web &amp; Desain Gambar</p>
+          <h1 id="hero-judul">Antarmuka web dan visual merek yang dirancang dengan tenang dan presisi.</h1>
+          <p class="hero-subjudul" id="hero-subjudul">Kami membantu bisnis dan kreator menyusun tampilan website yang mudah dipahami pengunjung serta ilustrasi merek yang konsisten.</p>
+          <div class="hero-actions">
+            <a href="#kontak" class="btn-primer" id="hero-tombol">Diskusi Proyek</a>
+            <a href="#galeri" class="link-sekunder">Lihat Karya Pilihan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="jasa" class="section reveal">
+      <div class="container">
+        <div class="section-grid-header">
+          <h2 id="jasa-judul">Layanan</h2>
+          <p id="jasa-subjudul">Setiap proyek dikerjakan bertahap mulai dari riset struktur hingga aset desain siap pakai.</p>
+        </div>
+        <div id="daftar-jasa" class="daftar-jasa"></div>
+      </div>
+    </section>
+
+    <section id="galeri" class="section reveal">
+      <div class="container">
+        <div class="section-grid-header">
+          <h2 id="galeri-judul">Karya Pilihan</h2>
+          <p id="galeri-subjudul">Dokumentasi proyek UI web dan desain gambar yang telah kami selesaikan bersama klien.</p>
+        </div>
+        <div id="daftar-galeri" class="grid-galeri"></div>
+      </div>
+    </section>
+
+    <section id="kontak" class="section reveal">
+      <div class="container">
+        <div class="kontak-grid">
+          <div class="kontak-intro">
+            <h2 id="kontak-judul">Mulai Diskusi</h2>
+            <p id="kontak-subjudul">Ceritakan kebutuhan website atau desain gambar Anda. Kami merespons setiap pesan dalam satu hari kerja.</p>
+            <a id="kontak-tombol" href="#kontak" target="_blank" rel="noopener noreferrer" class="btn-primer">
+              Kirim Pesan WhatsApp
+            </a>
+          </div>
+          <dl class="kontak-detail">
+            <div class="kontak-baris">
+              <dt>Email</dt>
+              <dd><a id="kontak-email" href="mailto:halo@karsavisual.id">halo@karsavisual.id</a></dd>
+            </div>
+            <div class="kontak-baris">
+              <dt>WhatsApp</dt>
+              <dd><span id="kontak-whatsapp">+6281234567890</span></dd>
+            </div>
+            <div class="kontak-baris">
+              <dt>Lokasi</dt>
+              <dd><span id="kontak-alamat">Semarang, Jawa Tengah</span></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p id="footer-teks">&copy; 2026 Karsa Visual Studio — UI Web &amp; Desain Gambar.</p>
+      <a href="#hero" class="back-to-top">Kembali ke atas</a>
+    </div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
