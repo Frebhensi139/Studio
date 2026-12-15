@@ -1,3 +1,3 @@
 window.STUDIO_CONFIG = {
-  API_URL: "https://admin-drab-eight-81.vercel.app/"
+  API_URL: "https://admin-studiovelia.vercel.app/"
 };
