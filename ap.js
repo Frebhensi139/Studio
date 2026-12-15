@@ -10,7 +10,10 @@ async function muatKontenWebsite() {
   try {
     const pemisah = apiUrl.includes('?') ? '&' : '?';
     const response = await fetch(`${apiUrl}${pemisah}t=${Date.now()}`, {
-      cache: 'no-store'
+      cache: 'no-store',
+      headers: {
+        'ngrok-skip-browser-warning': 'true'
+      }
     });
 
     if (!response.ok) {
